@@ -31,7 +31,7 @@ Python 3.11 | pandas | scikit-learn | seaborn | GitHub Actions
 ## 📬 Hire Me
 Need the same pipeline on **your** data?  
 📧 tanveerbrohi926@gmail.com  
-🔗 Portfolio: www.TanveerDataScience.com
+🔗 Portfolio: https://github.com/tanveerbrohi#:~:text=in%20the%20descrip%E2%80%A6-,tanveerbrohi.github.io,-Public
 
 ## 📄 Usage
 ```bash
